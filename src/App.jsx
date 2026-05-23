@@ -6,7 +6,9 @@ function App() {
   return (
     <>
 
+        <div className='grid justify-center items-center p-12'>
         <Home />
+        </div>
 
     </>
   )
